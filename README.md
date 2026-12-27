@@ -24,3 +24,12 @@ No API key is needed: the Hacker News API is open.
 ```
 flutter test
 ```
+
+## Android project
+
+The `android/` folder here was regenerated from a standard Flutter template, not exported with the original course project, so it has not been build-verified. If it gives you trouble, delete `android/` and run `flutter create .` in the project root to regenerate the platform folders for your own Flutter version.
+
+```
+flutter pub get
+flutter run
+```
